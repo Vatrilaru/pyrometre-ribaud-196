@@ -1,9 +1,9 @@
 {
-  "publicationId": "fb89755a-bafb-407a-ae89-c21e8a9f1abc",
+  "publicationId": "ee835d76-a84a-4175-b6d8-f0800d88e606",
   "project": {
     "schemaVersion": 1,
     "id": "ribaud-196",
-    "revision": 0,
+    "revision": 41,
     "overviewView": {
       "position": [
         1.65,
@@ -30,7 +30,7 @@
     "scenes": [
       {
         "id": "boitier",
-        "revision": 0,
+        "revision": 3,
         "title": {
           "fr": "Le boîtier optique",
           "en": "The optical housing"
@@ -115,8 +115,8 @@
               "en": "The graduated drum"
             },
             "body": {
-              "fr": "La notice décrit un tambour gradué sur le côté et un coin photométrique qui atténue la lumière de la source. Observe la molette dans le scan puis consulte l’inventaire pour le relevé des graduations.",
-              "en": "The inventory describes a graduated drum on the side and a photometric wedge that attenuates light from the source. Examine the dial in the scan and consult the inventory for a record of its markings."
+              "fr": "Le tambour déplace un coin photométrique qui atténue la lumière de la source. Sur le n° 196, le sélecteur indique deux plages, de 1 000° à 1 600° et de 1 600° à 3 000°. Le tambour porte deux séries de chiffres, de 0 à 30 par pas de 1 et de 100 à 165 par pas de 5. La fonction de la petite plaque marquée 0, 10 et 20 demeure inconnue.",
+              "en": "The drum moves a photometric wedge that dims the image of the source. The selector on no. 196 shows two ranges, from 1,000° to 1,600° and from 1,600° to 3,000°. The drum has two sets of markings, from 0 to 30 in steps of one and from 100 to 165 in steps of five. The purpose of the small plate marked 0, 10 and 20 is unknown."
             },
             "media": [
               {
@@ -134,8 +134,21 @@
         "sources": [
           {
             "id": "case-inventory",
-            "name": "Inventaire du patrimoine · IM67018007",
-            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67018007"
+            "name": "Inventaire du n° 196 · IM67017864",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+            "metadata": {
+              "claim": {
+                "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                "en": "The record identifies no. 196 with inventory number R10422."
+              },
+              "locator": {
+                "fr": "Rubrique « Précision sur l’inscription ».",
+                "en": "Inscription details section."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-01",
+              "status": "notice"
+            }
           },
           {
             "id": "case-photograph",
@@ -152,7 +165,7 @@
       },
       {
         "id": "plaque",
-        "revision": 0,
+        "revision": 1,
         "title": {
           "fr": "La plaque du fabricant",
           "en": "The maker’s plate"
@@ -213,29 +226,98 @@
               "en": "Jobin & Yvon"
             },
             "body": {
-              "fr": "L’inventaire relève une plaque Jobin & Yvon à Arcueil sur le dessus. Il signale également le numéro de série 662 gravé à l’avant. La photographie patrimoniale identifie cet exemplaire sous le numéro 196.",
-              "en": "The inventory records a Jobin & Yvon plate from Arcueil on the top and serial number 662 engraved at the front. The heritage photograph identifies this example as number 196."
+              "fr": "Sur la plaque du boîtier, l’inventaire relève « A. JOBIN et G. YVON », Paris et le numéro de série 196. Le numéro d’inventaire R10422 est peint en rouge sur le boîtier et sur un pied. La mention Arcueil figure sur la plaque d’un autre exemplaire, le n° 662.",
+              "en": "The inventory records “A. JOBIN et G. YVON”, Paris and serial number 196 on the plate. The inventory number R10422 is painted in red on the housing and one foot. Arcueil appears on the plate of another instrument, no. 662."
             },
             "media": []
           },
           {
             "id": "plate-2",
             "title": {
-              "fr": "Un instrument d’enseignement",
-              "en": "A teaching instrument"
+              "fr": "La fabrication du n° 196",
+              "en": "The making of no. 196"
             },
             "body": {
-              "fr": "Selon la notice, cet exemplaire servait aux travaux pratiques d’optique à Strasbourg, des années 1960 aux années 1990. La date exacte de fabrication reste à confirmer.",
-              "en": "According to the inventory, this example was used for practical optics classes in Strasbourg from the 1960s to the 1990s. Its exact date of manufacture remains unconfirmed."
+              "fr": "L’inventaire date le n° 196 du deuxième quart du XXe siècle. Le musée de l’Université de Mons situe le début de la fabrication du modèle en 1931. Ces repères suggèrent une fabrication entre 1931 et 1950 environ. L’année et le lieu d’assemblage de cet exemplaire restent inconnus.",
+              "en": "The inventory dates no. 196 to the second quarter of the twentieth century. The University of Mons museum puts the start of production for the model in 1931. Together these dates suggest that no. 196 was made between 1931 and about 1950. Its exact year and place of assembly are unknown."
             },
-            "media": []
+            "media": [],
+            "sources": [
+              {
+                "id": "plate-manufacture-inventory",
+                "name": "Inventaire du n° 196 · IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "L’inventaire attribue le n° 196 au deuxième quart du XXe siècle et le situe à l’Institut de physique pendant l’enquête de 2007.",
+                    "en": "The inventory dates no. 196 to the second quarter of the twentieth century and records it at the Institute of Physics during the 2007 survey."
+                  },
+                  "locator": {
+                    "fr": "Rubriques « Localisation », « Date de l’enquête » et « Historique ».",
+                    "en": "Location, survey date and history sections."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "plate-manufacture-source3",
+                "name": "HORIBA · usine d’Arcueil à partir de 1930",
+                "url": "https://www.horiba.com/int/scientific/resources/jobin-yvon-history-200-years-of-optical-innovation/places-of-interest/arcueil-france-1930-a-jobin-g-yvon/",
+                "metadata": {
+                  "claim": {
+                    "fr": "Jobin & Yvon a emménagé dans son usine d’Arcueil en 1930.",
+                    "en": "Jobin & Yvon moved into its Arcueil factory in 1930."
+                  },
+                  "locator": {
+                    "fr": "Premier paragraphe de la page sur Arcueil.",
+                    "en": "First paragraph of the Arcueil page."
+                  },
+                  "credit": "HORIBA",
+                  "verifiedOn": "2026-12-02",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "plate-manufacture-mons",
+                "name": "MUMONS · Le pyromètre du Labo W",
+                "url": "https://mumons.be/piecesdumois/sur-la-piste-du-labo-w-de-la-faculte-polytechnique-le-pyrometre-de-ribaud/",
+                "metadata": {
+                  "claim": {
+                    "fr": "Le musée situe le début de la fabrication du modèle en 1931 et l’acquisition de son n° 150 dans les années 1930.",
+                    "en": "The museum dates the start of production of the model to 1931 and the acquisition of its no. 150 to the 1930s."
+                  },
+                  "locator": {
+                    "fr": "Section « Le pyromètre de Ribaud ».",
+                    "en": "“Le pyromètre de Ribaud” section."
+                  },
+                  "credit": "Musée de l’Université de Mons",
+                  "verifiedOn": "2026-12-06",
+                  "status": "notice"
+                }
+              }
+            ]
           }
         ],
         "sources": [
           {
             "id": "plate-inventory",
-            "name": "Inventaire du patrimoine · IM67018007",
-            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67018007"
+            "name": "Inventaire du n° 196 · IM67017864",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+            "metadata": {
+              "claim": {
+                "fr": "Le relevé du n° 196 cite la mention Paris et le marquage peint R10422.",
+                "en": "The record for no. 196 lists the inscription Paris and the painted marking R10422."
+              },
+              "locator": {
+                "fr": "Rubrique « Précision sur l’inscription ».",
+                "en": "Inscription details section."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-01",
+              "status": "notice"
+            }
           },
           {
             "id": "plate-photograph",
@@ -252,7 +334,7 @@
       },
       {
         "id": "trepied",
-        "revision": 0,
+        "revision": 1,
         "title": {
           "fr": "Le trépied et les câbles",
           "en": "The tripod and leads"
@@ -310,14 +392,43 @@
           {
             "id": "stand-2",
             "title": {
-              "fr": "Ce qui subsiste de l’alimentation",
-              "en": "What remains of the power supply"
+              "fr": "Un filament à éclat stable",
+              "en": "Keeping the filament brightness steady"
             },
             "body": {
-              "fr": "Lors de l’enquête de 2007, l’inventaire a signalé l’absence de la source de tension séparée et la présence du cordon. Ce constat décrit l’état documenté en 2007.",
-              "en": "In the 2007 survey, the inventory recorded the separate power source as missing and the lead as present. This describes the condition documented in 2007."
+              "fr": "Dans le montage décrit en 1965, un accumulateur extérieur fournit le courant. L’opérateur règle le rhéostat en suivant l’indicateur de zéro. L’alimentation d’origine du n° 196 reste inconnue.",
+              "en": "In the 1965 design, a separate rechargeable battery supplies the current. The operator adjusts the rheostat while watching the zero indicator. The original power supply for no. 196 is unknown."
             },
-            "media": []
+            "media": [],
+            "sources": [
+              {
+                "id": "stand-power-manual",
+                "name": "Notice Jobin & Yvon (1965) · circuit du filament",
+                "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf#page=2",
+                "metadata": {
+                  "claim": {
+                    "fr": "Un accumulateur séparé alimente la lampe de référence. Le montage comprend un pont de Wheatstone, un rhéostat et un indicateur de contrôle.",
+                    "en": "A separate accumulator powers the reference lamp. The circuit uses a Wheatstone bridge, a rheostat and a monitoring meter."
+                  },
+                  "locator": {
+                    "fr": "Page 2 du PDF, schéma optique et texte d’accompagnement.",
+                    "en": "PDF page 2, optical diagram and accompanying text."
+                  },
+                  "credit": "Jobin & Yvon · notice commerciale conservée par PATSTEC",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "stand-power-source2",
+                "name": "",
+                "url": ""
+              },
+              {
+                "id": "stand-power-source3",
+                "name": "",
+                "url": ""
+              }
+            ]
           },
           {
             "id": "stand-3",
@@ -335,8 +446,21 @@
         "sources": [
           {
             "id": "stand-inventory",
-            "name": "Inventaire du patrimoine · IM67018007",
-            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67018007"
+            "name": "Inventaire du n° 196 · IM67017864",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+            "metadata": {
+              "claim": {
+                "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                "en": "The record identifies no. 196 with inventory number R10422."
+              },
+              "locator": {
+                "fr": "Rubrique « Précision sur l’inscription ».",
+                "en": "Inscription details section."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-01",
+              "status": "notice"
+            }
           },
           {
             "id": "stand-photograph",

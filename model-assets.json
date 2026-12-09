@@ -1,0 +1,25 @@
+{
+  "revision": "realityscan-39d8e59e-r1",
+  "profiles": {
+    "mobile": {
+      "file": "models/ribaud-mobile.glb",
+      "sha256": "ea8c7a9047918297fff917a7a066120103dda1390eda64656e02fe4b2ae2427e"
+    },
+    "rescue": {
+      "file": "models/ribaud-secours.glb",
+      "sha256": "00c4f698ce560d4e2a2f0f4d021d378619fd88ece1c9705827caf190a15f8a68"
+    },
+    "standard": {
+      "file": "models/ribaud-detail.glb",
+      "sha256": "4e8a53c1321fc070378dac117f97eb305b1829a14a5ed585830b24828bd9c8bd"
+    },
+    "fidelity": {
+      "file": "models/ribaud-haute-fidelite.glb",
+      "sha256": "c8a0aebcddd2657798a5be241c1b7c089c8529b3adebde946ab765f4cb0caa40"
+    },
+    "conservation": {
+      "file": "models/ribaud-conservation.glb",
+      "sha256": "d0d7b92d4b4edb08a0702d327cdb82eb487cc6879f56bf5aa7bee8f679deb791"
+    }
+  }
+}
