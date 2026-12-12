@@ -1,0 +1,37 @@
+name: Public artifact integrity
+on:
+  push:
+    branches: [qa/quality-artifact-r41-20261212]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify published model hashes and media references
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re
+          root = pathlib.Path.cwd().resolve()
+          def local(name):
+              p = (root / name).resolve()
+              assert p.is_relative_to(root) and p.is_file()
+              return p
+          m = json.loads(local('model-assets.json').read_text())
+          assert set(m['profiles']) == {'mobile','rescue','standard','fidelity','conservation'}
+          for profile in m['profiles'].values():
+              assert re.fullmatch(r'[0-9a-f]{64}', profile['sha256'])
+              p = local(profile['file'])
+              assert hashlib.sha256(p.read_bytes()).hexdigest() == profile['sha256']
+          pub = json.loads(local('publication.json').read_text())
+          for name in pub['assets'].values():
+              local(name)
+          for name in ('index.html','lecture.html'):
+              local(name)
+          print('PASS: five model hashes, publication media references and HTML entry points')
+          PY
