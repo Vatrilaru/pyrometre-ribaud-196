@@ -35,3 +35,5 @@ jobs:
               local(name)
           print('PASS: five model hashes, publication media references and HTML entry points')
           PY
+      - name: Verify editorial synchronization and educational content
+        run: node .github/scripts/verify-editorial-sync.mjs . --self-test
