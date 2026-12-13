@@ -94,8 +94,8 @@
               "en": "Gustave Ribaud (1884–1963)"
             },
             "body": {
-              "fr": "Né Marcel Gustave Ribaud le 9 janvier 1884 à Conflans-sur-Lanterne, en Haute-Saône, il étudie à Belfort et à Nancy avant d’entrer à l’École normale supérieure en 1906. Agrégé de physique en 1909, il rejoint l’Université de Strasbourg en 1919, où il développe ses recherches sur les hautes températures.",
-              "en": "Born Marcel Gustave Ribaud on 9 January 1884 in Conflans-sur-Lanterne, Haute-Saône, he studied in Belfort and Nancy before entering the École normale supérieure in 1906. He gained his teaching qualification in physics in 1909 and joined the University of Strasbourg in 1919, where he developed his research into high temperatures."
+              "fr": "Gustave Ribaud naît le 9 janvier 1884 à Conflans-sur-Lanterne, en Haute-Saône. Le relevé de son acte de naissance n° 2 donne les prénoms Marcel Gustave. Après des études à Belfort et à Nancy, il entre à l’École normale supérieure en 1906. Agrégé de physique en 1909, il rejoint la faculté des sciences de Strasbourg en 1919, où il poursuit ses recherches sur les hautes températures.",
+              "en": "Gustave Ribaud was born on 9 January 1884 in Conflans-sur-Lanterne, Haute-Saône. The transcription of his birth record no. 2 gives the forenames Marcel Gustave. After studying in Belfort and Nancy, he entered the École normale supérieure in 1906. He passed the French agrégation in physics in 1909 and joined the Faculty of Science in Strasbourg in 1919, where he pursued research on high temperatures."
             },
             "media": [],
             "sources": [
@@ -332,8 +332,8 @@
               "en": "Measuring temperature at a distance"
             },
             "body": {
-              "fr": "Ce pyromètre mesure la température d’une source très chaude en observant la lumière qu’elle émet. Il peut servir à regarder un métal porté au rouge sans toucher le métal. La lecture donne une température de brillance. Pour en déduire la température réelle, il faut tenir compte de l’émissivité de la surface.",
-              "en": "This pyrometer measures the temperature of a very hot source by observing the light it emits. It can be used to look at red-hot metal without touching it. The reading gives a brightness temperature. To infer the actual temperature, you need to account for the surface’s emissivity."
+              "fr": "Sans toucher une source incandescente, ce pyromètre compare son éclat à celui d’un filament de référence. Lorsqu’il est correctement étalonné, il indique une température de luminance (ou de brillance) : à une longueur d’onde donnée, celle d’un corps noir ayant la même luminance spectrale que la source. Pour en déduire la température thermodynamique, il faut notamment connaître l’émissivité spectrale de la surface dans la bande observée.",
+              "en": "Without touching a glowing source, this pyrometer compares its brightness with that of a reference filament. When correctly calibrated, it indicates a radiance (brightness) temperature: at a given wavelength, the temperature of a blackbody with the same spectral radiance as the source. Inferring the thermodynamic temperature requires, among other things, knowledge of the surface’s spectral emissivity in the observed band."
             },
             "media": []
           },
@@ -604,8 +604,8 @@
               "en": "1. Balance the reference"
             },
             "body": {
-              "fr": "La vis au-dessus de l’oculaire règle le courant du filament. Amène l’aiguille du galvanomètre au zéro dans le schéma. Le zéro marque le réglage de référence. Le filament reste allumé et sa luminance reste fixe pendant la comparaison.",
-              "en": "The screw above the eyepiece adjusts the current through the filament. Bring the galvanometer needle to zero to set the reference. The filament stays lit at a fixed brightness during the comparison."
+              "fr": "Dans l’atelier, utilise les boutons − et + pour amener l’aiguille du galvanomètre au zéro. La vis de réglage du n° 196 se trouve au-dessus de l’oculaire. Dans le circuit décrit par Jobin & Yvon, l’équilibrage du pont de Wheatstone permet de régler le courant de référence. Le zéro du galvanomètre ne signifie pas que le courant du filament est nul : le filament reste allumé, à un éclat de référence stable pendant la comparaison.",
+              "en": "In the workshop, use the − and + buttons to bring the galvanometer needle to zero. The adjustment screw on no. 196 is above the eyepiece. In the circuit described by Jobin & Yvon, balancing the Wheatstone bridge sets the reference current. A zero galvanometer reading does not mean that the filament current is zero: the filament stays lit at a stable reference brightness during the comparison."
             },
             "media": [],
             "mediaKind": "none"
@@ -617,8 +617,8 @@
               "en": "2. Insert the red filter"
             },
             "body": {
-              "fr": "Actionne le commutateur sous l’objectif et observe ce que tu verrais dans l’oculaire. Le filtre laisse passer la partie rouge de la lumière du filament et de la source.",
-              "en": "Use the switch below the objective lens and watch the view through the eyepiece. The filter lets the red light from the filament and the source through."
+              "fr": "Dans l’atelier, actionne le commutateur sous l’objectif pour interposer le filtre rouge, puis observe l’oculaire simulé. Le filtre laisse passer préférentiellement une bande rouge du rayonnement du filament et de la source, ce qui facilite la comparaison de leurs éclats. Le coin absorbant du tambour agit séparément sur l’atténuation de l’image de la source.",
+              "en": "In the workshop, use the switch below the objective lens to insert the red filter, then look through the simulated eyepiece. The filter preferentially transmits a red band of the radiation from both the filament and the source, making their brightness easier to compare. The drum’s absorbing wedge separately controls the attenuation of the source image."
             },
             "media": [],
             "mediaKind": "none"
@@ -1011,8 +1011,8 @@
               "en": "Keeping the instrument steady and powered"
             },
             "body": {
-              "fr": "Le trépied et sa colonne télescopique permettent d’ajuster la hauteur et de garder une visée stable. Le cordon apporte le courant qui chauffe le filament de référence. Son éclat doit rester constant pendant qu’on le compare à la lumière du métal.",
-              "en": "The tripod and telescopic column let the operator adjust the height and keep the sight steady. The lead supplies the current that heats the reference filament. Its brightness must stay constant while the operator compares it with the light from the metal."
+              "fr": "Le trépied et son support télescopique permettent d’ajuster la hauteur et de stabiliser la visée. Dans le montage décrit par Jobin & Yvon, un accumulateur séparé alimente le circuit de la lampe de référence. Le filament chauffé par le courant fournit un éclat de référence maintenu stable pendant la comparaison.",
+              "en": "The tripod and telescopic support allow the height to be adjusted and the view to be stabilised. In the arrangement described by Jobin & Yvon, a separate rechargeable battery powers the reference lamp circuit. The electrically heated filament provides a stable reference brightness during the comparison."
             },
             "media": [],
             "sources": [
