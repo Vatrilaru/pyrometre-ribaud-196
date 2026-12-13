@@ -1,9 +1,9 @@
 {
-  "publicationId": "ee835d76-a84a-4175-b6d8-f0800d88e606",
+  "publicationId": "4661c0ba-1715-4d73-bce0-d4cfe72252df",
   "project": {
     "schemaVersion": 1,
     "id": "ribaud-196",
-    "revision": 41,
+    "revision": 43,
     "overviewView": {
       "position": [
         1.65,
@@ -23,14 +23,255 @@
       "en": "Ribaud pyrometer"
     },
     "orderedSceneIds": [
+      "origines-ribaud",
       "boitier",
+      "manipulation-virtuelle",
       "plaque",
-      "trepied"
+      "trepied",
+      "laboratoire-strasbourg"
     ],
     "scenes": [
       {
+        "id": "origines-ribaud",
+        "revision": 0,
+        "title": {
+          "fr": "Aux origines du pyromètre",
+          "en": "The origins of the pyrometer"
+        },
+        "observation": {
+          "position": [
+            1.57,
+            1.84,
+            3.64
+          ],
+          "target": [
+            0,
+            0.02,
+            0
+          ],
+          "fov": 39
+        },
+        "view": {
+          "position": [
+            0.7,
+            1.74,
+            3.86
+          ],
+          "target": [
+            0,
+            0.07,
+            0.02
+          ],
+          "fov": 39
+        },
+        "anchor": [
+          0.199644553,
+          0.999198551,
+          -0.012955833
+        ],
+        "size": 48,
+        "visible": true,
+        "duration": 3.4,
+        "points": [
+          [
+            1.31,
+            1.87,
+            3.75
+          ],
+          [
+            0.96,
+            1.82,
+            3.84
+          ]
+        ],
+        "side": "left",
+        "panelWidth": 375,
+        "pages": [
+          {
+            "id": "origines-1",
+            "title": {
+              "fr": "Gustave Ribaud (1884–1963)",
+              "en": "Gustave Ribaud (1884–1963)"
+            },
+            "body": {
+              "fr": "Né Marcel Gustave Ribaud le 9 janvier 1884 à Conflans-sur-Lanterne, en Haute-Saône, il étudie à Belfort et à Nancy avant d’entrer à l’École normale supérieure en 1906. Agrégé de physique en 1909, il rejoint l’Université de Strasbourg en 1919, où il développe ses recherches sur les hautes températures.",
+              "en": "Born Marcel Gustave Ribaud on 9 January 1884 in Conflans-sur-Lanterne, Haute-Saône, he studied in Belfort and Nancy before entering the École normale supérieure in 1906. He gained his teaching qualification in physics in 1909 and joined the University of Strasbourg in 1919, where he developed his research into high temperatures."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "lab-identite-etat-civil",
+                "name": "Archives de la Haute-Saône · Acte de naissance n° 2",
+                "url": "https://archives.haute-saone.fr/ark:/77977/vtad78322afbdcd0d04/daogrp/0/1?id=https%3A%2F%2Farchives.haute-saone.fr%2Fark%3A%2F77977%2Fvtad78322afbdcd0d04%2Fcanvas%2F0%2F33",
+                "metadata": {
+                  "claim": {
+                    "fr": "L’acte du 9 janvier 1884 enregistre les prénoms Marcel Gustave.",
+                    "en": "The record dated 9 January 1884 gives the names Marcel Gustave."
+                  },
+                  "locator": {
+                    "fr": "Conflans-sur-Lanterne, état civil 1883–1892, vue 33 sur 242, en haut de la page gauche.",
+                    "en": "Conflans-sur-Lanterne, civil register 1883–1892, image 33 of 242, at the top of the left page."
+                  },
+                  "credit": "Archives départementales de la Haute-Saône",
+                  "verifiedOn": "2026-12-06",
+                  "status": "scan"
+                }
+              },
+              {
+                "id": "lab-identite-persee",
+                "name": "Charle et Telkès · Notice biographique (1989)",
+                "url": "https://www.persee.fr/doc/inrp_0298-5632_1989_ant_25_1_8753",
+                "metadata": {
+                  "claim": {
+                    "fr": "Le dictionnaire documente les études à Belfort et Nancy, l’entrée à l’École normale supérieure en 1906 et le parcours à Strasbourg.",
+                    "en": "The dictionary documents Ribaud’s schooling in Belfort and Nancy, his entry to the École normale supérieure in 1906 and his career in Strasbourg."
+                  },
+                  "locator": {
+                    "fr": "Page 247, Études et Carrière.",
+                    "en": "Page 247, Education and Career."
+                  },
+                  "credit": "Christophe Charle et Eva Telkès · Persée",
+                  "verifiedOn": "2026-12-06",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "origines-cths",
+                "name": "CTHS · Notice biographique",
+                "url": "https://www.cths.fr/an/savant.php?id=112837",
+                "metadata": {
+                  "claim": {
+                    "fr": "La notice confirme la date et le lieu de naissance ainsi que les étapes de la carrière scientifique.",
+                    "en": "The entry confirms the date and place of birth and key stages of his scientific career."
+                  },
+                  "locator": {
+                    "fr": "Rubriques Naissance et Biographie.",
+                    "en": "Birth and Biography sections."
+                  },
+                  "credit": "Académie des sciences · CTHS",
+                  "verifiedOn": "2026-12-07",
+                  "status": "notice"
+                }
+              }
+            ]
+          },
+          {
+            "id": "origines-2",
+            "title": {
+              "fr": "Le soutien de la fondation Edmond de Rothschild",
+              "en": "Support from the Edmond de Rothschild Foundation"
+            },
+            "body": {
+              "fr": "Avec l’aide de la fondation Edmond de Rothschild, Ribaud crée un laboratoire de pyrométrie optique à Strasbourg. Son équipe y met au point des références à partir de métaux en fusion. Elles servent à étalonner un pyromètre assez maniable pour mesurer la température des fours. Le n° 196 présenté ici appartient à ce type d’instrument.",
+              "en": "With support from the Edmond de Rothschild Foundation, Ribaud set up an optical pyrometry laboratory in Strasbourg. His team used the melting points of metals to establish temperature references. These helped calibrate a pyrometer that was practical enough for use at furnaces. No. 196, shown here, is an example of that design."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "origines-kastler-fondation",
+                "name": "Alfred Kastler · Le laboratoire de pyrométrie optique",
+                "url": "https://www.academie-sciences.fr/pdf/eloges/ribaud_notice.pdf#page=13",
+                "metadata": {
+                  "locator": {
+                    "fr": "Pages 13 et 14 du PDF, p. 239 et 240.",
+                    "en": "PDF pages 13 and 14, printed pages 239 and 240."
+                  },
+                  "credit": "Alfred Kastler · Académie des sciences",
+                  "verifiedOn": "2026-12-03",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "origines-inventaire",
+                "name": "Inventaire du n° 196 · IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                    "en": "The record identifies no. 196 with inventory number R10422."
+                  },
+                  "locator": {
+                    "fr": "Rubrique « Précision sur l’inscription ».",
+                    "en": "Inscription details section."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "origines-fondation-source3",
+                "name": "Center for Israel Education · 75 Zionist Founders",
+                "url": "https://israeled.org/wp-content/uploads/2023/06/75-Zionist-Founders.pdf#page=8",
+                "metadata": {
+                  "locator": {
+                    "fr": "Page 8 du PDF, dernier portrait.",
+                    "en": "PDF page 8, final portrait."
+                  },
+                  "rights": {
+                    "fr": "Domaine public selon le document, qui n’identifie pas le photographe.",
+                    "en": "Marked as public domain in the document, which does not identify the photographer."
+                  },
+                  "credit": "Center for Israel Education",
+                  "verifiedOn": "2026-12-04",
+                  "status": "notice"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "origines-inventory",
+            "name": "Inventaire du n° 196 · IM67017864",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+            "metadata": {
+              "claim": {
+                "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                "en": "The record identifies no. 196 with inventory number R10422."
+              },
+              "locator": {
+                "fr": "Rubrique « Précision sur l’inscription ».",
+                "en": "Inscription details section."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-01",
+              "status": "notice"
+            }
+          },
+          {
+            "id": "origines-photograph",
+            "name": "Photographie du n° 196 · IVR42_20076700151NUCA",
+            "url": "https://pop.culture.gouv.fr/notice/memoire/IVR42_20076700151NUCA",
+            "metadata": {
+              "claim": {
+                "fr": "Cette photographie du n° 196 a été prise en 2007.",
+                "en": "This photograph of no. 196 was taken in 2007."
+              },
+              "locator": {
+                "fr": "Notice Mémoire, rubriques « Objet », « Auteur » et « Datation ».",
+                "en": "Mémoire record, object, photographer and date sections."
+              },
+              "rights": {
+                "fr": "La réutilisation de la photographie nécessite l’autorisation du titulaire des droits.",
+                "en": "Reuse of the photograph requires permission from the rights holder."
+              },
+              "credit": "F. Harster · Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-02",
+              "status": "notice"
+            }
+          },
+          {
+            "id": "origines-source3",
+            "name": "",
+            "url": ""
+          }
+        ],
+        "mode": "orbit"
+      },
+      {
         "id": "boitier",
-        "revision": 3,
+        "revision": 0,
         "title": {
           "fr": "Le boîtier optique",
           "en": "The optical housing"
@@ -62,9 +303,9 @@
           "fov": 36
         },
         "anchor": [
-          -0.31,
-          0.75,
-          0.22
+          -0.372247,
+          0.721417,
+          0.114244
         ],
         "size": 48,
         "visible": true,
@@ -87,12 +328,12 @@
           {
             "id": "case-1",
             "title": {
-              "fr": "Mesurer la chaleur à distance",
-              "en": "Measuring heat at a distance"
+              "fr": "Mesurer la température à distance",
+              "en": "Measuring temperature at a distance"
             },
             "body": {
-              "fr": "Ce pyromètre mesure la température d’une source très chaude en observant la lumière qu’elle émet. Il peut servir à regarder un métal porté au rouge sans toucher le métal.",
-              "en": "This pyrometer measures the temperature of a very hot source by observing the light it emits. It can be used to look at red-hot metal without touching it."
+              "fr": "Ce pyromètre mesure la température d’une source très chaude en observant la lumière qu’elle émet. Il peut servir à regarder un métal porté au rouge sans toucher le métal. La lecture donne une température de brillance. Pour en déduire la température réelle, il faut tenir compte de l’émissivité de la surface.",
+              "en": "This pyrometer measures the temperature of a very hot source by observing the light it emits. It can be used to look at red-hot metal without touching it. The reading gives a brightness temperature. To infer the actual temperature, you need to account for the surface’s emissivity."
             },
             "media": []
           },
@@ -126,6 +367,142 @@
                 "alt": {
                   "fr": "Le tambour gradué monté sur le boîtier optique, détail du scan photogrammétrique.",
                   "en": "The graduated drum on the optical housing, detail from the photogrammetry scan."
+                }
+              }
+            ]
+          },
+          {
+            "id": "case-4",
+            "title": {
+              "fr": "Comment lire les chiffres du tambour ?",
+              "en": "How do you read the drum markings?"
+            },
+            "body": {
+              "fr": "Les plaques du n° 196 portent « 1000° A 1600° » et « 1600° A 3000° ». Le tambour est gradué de 0 à 30 par pas de 1 côté boîtier, et de 100 à 165 par pas de 5 côté disque. La notice Jobin & Yvon de 1965 décrit deux échelles en degrés Celsius, de 1 000 à 1 600 °C et de 1 500 à 3 000 °C. Avec la résistance optionnelle du pont de Wheatstone, elle annonce des mesures entre 850 et 1 000 °C et une troisième échelle graduée de 850 à 1 050 °C.\n\nLes séries 8,5–10,5, 15–30 et 100–165 du n° 662 donnent un point de comparaison, pas l’étalonnage du n° 196. Pour ce dernier, les chiffres pourraient être abrégés : 130 correspondrait à 1 300 °C dans la gamme basse, et 22 à 2 200 °C dans la gamme haute. Le repère de lecture, la signification des divisions sous 16 et la fonction de la petite plaque 0–20 restent à établir.\n\nLes six lectures de l’atelier sont des illustrations documentaires. La courbe de Rousseau de 1934 montre que des rotations égales peuvent correspondre à des écarts de température différents, pour un autre instrument. Elle ne permet pas de vérifier la justesse actuelle du n° 196.",
+              "en": "The plates on no. 196 are marked “1000° A 1600°” and “1600° A 3000°”. The drum is marked from 0 to 30 in steps of one on the housing side, and from 100 to 165 in steps of five on the disc side. The 1965 Jobin & Yvon brochure describes two scales in degrees Celsius, 1,000–1,600 °C and 1,500–3,000 °C. With the optional resistor in the Wheatstone bridge, it gives a measuring range of 850–1,000 °C and a third scale marked from 850 to 1,050 °C.\n\nThe 8.5–10.5, 15–30 and 100–165 series on no. 662 provide a comparison, not a calibration of no. 196. On the latter instrument, the numbers may be abbreviated: 130 would correspond to 1,300 °C in the lower range, and 22 to 2,200 °C in the upper range. The reading index, the meaning of divisions below 16 and the purpose of the small 0–20 plate remain unknown.\n\nThe six readings in the workshop are documentary illustrations. Rousseau’s 1934 curve shows how equal turns can correspond to different temperature intervals on a different instrument. It does not establish the present-day accuracy of no. 196."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "dial-reading-maker",
+                "name": "Jobin & Yvon · Notice du constructeur",
+                "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf#page=3",
+                "metadata": {
+                  "claim": {
+                    "fr": "Le tambour déplace le coin photométrique ; ses deux échelles sont en degrés Celsius (1 000–1 600 et 1 500–3 000 °C). Le dispositif optionnel permet des mesures de 850 à 1 000 °C, avec une troisième échelle de 850 à 1 050 °C.",
+                    "en": "The drum moves the photometric wedge; its two scales are in degrees Celsius (1,000–1,600 and 1,500–3,000 °C). The optional arrangement allows measurements from 850 to 1,000 °C, with a third scale marked from 850 to 1,050 °C."
+                  },
+                  "locator": {
+                    "fr": "Page 3 du PDF, principe de lecture et dispositif 850–1 000 °C.",
+                    "en": "PDF page 3, reading principle and 850–1,000 °C arrangement."
+                  },
+                  "credit": "Jobin & Yvon · document diffusé par PATSTEC",
+                  "verifiedOn": "2026-12-12",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "dial-reading-662",
+                "name": "Inventaire du n° 662 · IM67018007",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67018007",
+                "metadata": {
+                  "claim": {
+                    "fr": "Le tambour du n° 662 porte les séries 8,5 à 10,5, 15 à 30 et 100 à 165.",
+                    "en": "The drum on no. 662 is marked 8.5 to 10.5, 15 to 30 and 100 to 165."
+                  },
+                  "locator": {
+                    "fr": "Rubrique « Précision sur l’inscription ».",
+                    "en": "Inscription details section."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-04",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "dial-reading-rousseau",
+                "name": "Étienne T. Rousseau · Étalonnage du pyromètre Ribaud (1934)",
+                "url": "https://pepite-depot.univ-lille.fr/LIBRE/Th_Num/1934/50376-1934-6U.pdf#page=26",
+                "metadata": {
+                  "claim": {
+                    "fr": "Rousseau relie la division mécanique à l’inverse de la température absolue dans son propre étalonnage.",
+                    "en": "Rousseau relates the mechanical division to the reciprocal of absolute temperature in his own calibration."
+                  },
+                  "locator": {
+                    "fr": "Page 26 du PDF, figure 6.",
+                    "en": "PDF page 26, figure 6."
+                  },
+                  "credit": "Étienne T. Rousseau · Université de Lille",
+                  "verifiedOn": "2026-12-04",
+                  "status": "notice"
+                }
+              }
+            ]
+          },
+          {
+            "id": "case-radiance",
+            "title": {
+              "fr": "Pourquoi la lecture peut être plus basse",
+              "en": "Why the reading can be lower"
+            },
+            "body": {
+              "fr": "Un corps noir est une référence idéale. À température égale, une surface qui émet moins de lumière rouge paraît moins brillante. Le pyromètre indique alors la température qu’aurait un corps noir donnant le même éclat : la température de brillance.\n\nÀ 650 nm, on compare un corps noir et une surface à 1 500 °C. Pour cette surface, une émissivité de 0,8, 0,5 ou 0,2 donne respectivement une température de brillance d’environ 1 469 °C, 1 407 °C ou 1 298 °C. Si l’émissivité spectrale est connue, la loi de Planck permet de corriger cette lecture.\n\nCet exemple suppose une lumière monochromatique, sans rayonnement réfléchi ni absorption extérieure. Il ne constitue pas un étalonnage du n° 196 : le filtre, l’état de l’instrument et la surface visée doivent être caractérisés.",
+              "en": "A blackbody is an ideal reference. At the same temperature, a surface emitting less red light appears dimmer. The pyrometer then indicates the temperature a blackbody would need to have the same spectral radiance: the brightness temperature.\n\nAt 650 nm, compare a blackbody and a surface at 1,500 °C. For that surface, emissivities of 0.8, 0.5 and 0.2 give brightness temperatures of about 1,469 °C, 1,407 °C and 1,298 °C, respectively. If the spectral emissivity is known, Planck’s law can be used to correct the reading.\n\nThis example assumes monochromatic light, no reflected radiation and no external absorption. It is not a calibration of no. 196: the filter, condition of the instrument and observed surface must be characterised."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "radiance-nbs-1962",
+                "name": "Kostkowski & Lee · NBS Monograph 41 (1962)",
+                "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph41.pdf#page=31",
+                "metadata": {
+                  "claim": {
+                    "fr": "La température réelle peut être déduite de la température de brillance et de l’émissivité spectrale.",
+                    "en": "True temperature can be inferred from brightness temperature and spectral emissivity."
+                  },
+                  "locator": {
+                    "fr": "§ 6.1, p. 25 imprimée, équations 6-1 et 6-2.",
+                    "en": "Section 6.1, printed p. 25, equations 6-1 and 6-2."
+                  },
+                  "credit": "H. J. Kostkowski, R. D. Lee · National Bureau of Standards",
+                  "verifiedOn": "2026-12-07",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "radiance-ribaud-1930",
+                "name": "Gustave Ribaud · Températures des flammes (1930)",
+                "url": "https://cnum.cnam.fr/pgi/redir.php?ident=8B83.10&onglet=c",
+                "metadata": {
+                  "claim": {
+                    "fr": "Ribaud explique la nécessité de corriger le pouvoir émissif lorsqu’un fil métallique est mesuré au pyromètre.",
+                    "en": "Ribaud explains the need for an emissivity correction when a metal wire is measured by a pyrometer."
+                  },
+                  "locator": {
+                    "fr": "p. 17, Mesure de la température vraie des flammes.",
+                    "en": "p. 17, measurement of the true temperature of flames."
+                  },
+                  "credit": "Gustave Ribaud · CNUM, Conservatoire national des arts et métiers",
+                  "verifiedOn": "2026-12-07",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "radiance-maker-notice",
+                "name": "Jobin & Yvon · Notice du constructeur",
+                "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf#page=2",
+                "metadata": {
+                  "claim": {
+                    "fr": "Le filtre rouge sélectionne une région spectrale et le coin absorbant règle la brillance apparente de la source, tandis que le courant du filament reste fixe.",
+                    "en": "The red filter selects a spectral region and the absorbing wedge adjusts apparent source brightness while filament current remains fixed."
+                  },
+                  "locator": {
+                    "fr": "Pages 2 et 3 du PDF, principe et schéma optique.",
+                    "en": "PDF pages 2 and 3, principle and optical diagram."
+                  },
+                  "credit": "Jobin & Yvon · document diffusé par PATSTEC",
+                  "verifiedOn": "2026-12-07",
+                  "status": "notice"
                 }
               }
             ]
@@ -164,8 +541,245 @@
         "mode": "approach"
       },
       {
+        "id": "manipulation-virtuelle",
+        "revision": 0,
+        "title": {
+          "fr": "Manipuler virtuellement le pyromètre",
+          "en": "Try the pyrometer"
+        },
+        "observation": {
+          "position": [
+            0.7,
+            1.54,
+            2.2
+          ],
+          "target": [
+            -0.2,
+            0.54,
+            0
+          ],
+          "fov": 36
+        },
+        "view": {
+          "position": [
+            0.53,
+            1.23,
+            1.93
+          ],
+          "target": [
+            -0.06,
+            0.59,
+            0.09
+          ],
+          "fov": 36
+        },
+        "anchor": [
+          0.237093653,
+          0.594933573,
+          0.266363259
+        ],
+        "size": 48,
+        "visible": true,
+        "duration": 2.1,
+        "points": [
+          [
+            0.71,
+            1.46,
+            2.17
+          ],
+          [
+            0.64,
+            1.34,
+            2.04
+          ]
+        ],
+        "side": "right",
+        "panelWidth": 365,
+        "panelVisible": true,
+        "pages": [
+          {
+            "id": "manip-1-zero",
+            "title": {
+              "fr": "1. Équilibrer la référence",
+              "en": "1. Balance the reference"
+            },
+            "body": {
+              "fr": "La vis au-dessus de l’oculaire règle le courant du filament. Amène l’aiguille du galvanomètre au zéro dans le schéma. Le zéro marque le réglage de référence. Le filament reste allumé et sa luminance reste fixe pendant la comparaison.",
+              "en": "The screw above the eyepiece adjusts the current through the filament. Bring the galvanometer needle to zero to set the reference. The filament stays lit at a fixed brightness during the comparison."
+            },
+            "media": [],
+            "mediaKind": "none"
+          },
+          {
+            "id": "manip-2-filtre",
+            "title": {
+              "fr": "2. Interposer le filtre rouge",
+              "en": "2. Insert the red filter"
+            },
+            "body": {
+              "fr": "Actionne le commutateur sous l’objectif et observe ce que tu verrais dans l’oculaire. Le filtre laisse passer la partie rouge de la lumière du filament et de la source.",
+              "en": "Use the switch below the objective lens and watch the view through the eyepiece. The filter lets the red light from the filament and the source through."
+            },
+            "media": [],
+            "mediaKind": "none"
+          },
+          {
+            "id": "manip-3-echelle",
+            "title": {
+              "fr": "3. Choisir l’échelle",
+              "en": "3. Select the scale"
+            },
+            "body": {
+              "fr": "Le curseur près de l’oculaire permet de choisir une des deux échelles. Sur les plaques du n° 196, on lit « 1000° A 1600° » et « 1600° A 3000° ». Choisis une inscription.",
+              "en": "The slider near the eyepiece lets you choose between two scales. The plates on no. 196 read “1000° A 1600°” and “1600° A 3000°”. Choose one of the markings to continue."
+            },
+            "media": [],
+            "mediaKind": "none"
+          },
+          {
+            "id": "manip-4-coincidence",
+            "title": {
+              "fr": "4. Faire disparaître le filament",
+              "en": "4. Make the filament disappear"
+            },
+            "body": {
+              "fr": "Le tambour déplace le coin photométrique et assombrit l’image de la source. Le filament garde la même luminance. Fais varier l’atténuation jusqu’à ce que le filament se confonde avec le fond.",
+              "en": "The drum moves the photometric wedge, dimming the image of the source. The filament stays at the same brightness. Adjust the background until the filament blends into it."
+            },
+            "media": [],
+            "mediaKind": "none"
+          },
+          {
+            "id": "manip-5-lecture",
+            "title": {
+              "fr": "5. Que lit-on sur le tambour ?",
+              "en": "5. What can you read from the drum?"
+            },
+            "body": {
+              "fr": "Le tambour déplace le coin absorbant (coin photométrique) et atténue l’image de la source ; le filament de référence reste allumé. Lorsqu’il se confond avec le fond, lis l’échelle de la gamme choisie. Pour un instrument correctement étalonné, elle indique une température de luminance (ou de brillance) en degrés Celsius. Pour en déduire la température réelle, il faut notamment connaître l’émissivité spectrale de la source. Les six lectures de l’atelier sont illustratives : la correspondance exacte des graduations du n° 196 et sa justesse actuelle n’ont pas été vérifiées par un étalonnage individuel.",
+              "en": "Turning the drum moves the absorbing (photometric) wedge and dims the image of the source; the reference filament stays lit. When the filament blends into the background, read the scale for the selected range. On a properly calibrated instrument, it indicates a radiance (brightness) temperature in degrees Celsius. Inferring the actual temperature requires, among other things, knowledge of the source’s spectral emissivity. The six readings in the workshop are illustrative: the exact correspondence of the markings on no. 196 and its present-day accuracy have not been verified by individual calibration."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "revue-manip-5-lecture-1",
+                "name": "Jobin & Yvon · Notice du constructeur",
+                "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf#page=3",
+                "metadata": {
+                  "claim": {
+                    "fr": "La mesure est effectuée à la disparition visuelle du filament. Le tambour déplace le coin absorbant et porte deux échelles en degrés Celsius.",
+                    "en": "The reading is taken when the filament visually disappears. The drum moves the absorbing wedge and carries two scales in degrees Celsius."
+                  },
+                  "locator": {
+                    "fr": "Page 3 du PDF, paragraphe sur la disparition du filament et les deux échelles.",
+                    "en": "PDF page 3, paragraph on filament disappearance and the two scales."
+                  },
+                  "credit": "Jobin & Yvon · document diffusé par PATSTEC",
+                  "verifiedOn": "2026-12-12",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "revue-manip-5-lecture-2",
+                "name": "Kostkowski & Lee · NBS Monograph 41 (1962)",
+                "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph41.pdf#page=31",
+                "metadata": {
+                  "claim": {
+                    "fr": "La température réelle peut être déduite de la température de brillance et de l’émissivité spectrale.",
+                    "en": "True temperature can be inferred from brightness temperature and spectral emissivity."
+                  },
+                  "locator": {
+                    "fr": "§ 6.1, p. 25 imprimée, équations 6-1 et 6-2.",
+                    "en": "Section 6.1, printed p. 25, equations 6-1 and 6-2."
+                  },
+                  "credit": "H. J. Kostkowski, R. D. Lee · National Bureau of Standards",
+                  "verifiedOn": "2026-12-07",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "revue-manip-5-lecture-3",
+                "name": "Inventaire du n° 196 · IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "La notice du n° 196 décrit le galvanomètre et sa vis, le commutateur du filtre rouge, le curseur d’échelle et le tambour. Elle relève les inscriptions des deux plaques de sélection.",
+                    "en": "The record for no. 196 describes the galvanometer and its adjustment screw, the red-filter switch, the scale selector and the drum. It records the inscriptions on the two selector plates."
+                  },
+                  "locator": {
+                    "fr": "Rubriques Description matérielle et Précision sur l’inscription.",
+                    "en": "Material description and inscription details sections."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              }
+            ],
+            "mediaKind": "none"
+          }
+        ],
+        "sources": [
+          {
+            "id": "manip-inventaire-196",
+            "name": "Inventaire du n° 196 · IM67017864",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+            "metadata": {
+              "claim": {
+                "fr": "La notice du n° 196 décrit le galvanomètre et sa vis, le commutateur du filtre rouge, le curseur d’échelle et le tambour. Elle relève les inscriptions des deux plaques de sélection.",
+                "en": "The record for no. 196 describes the galvanometer and its adjustment screw, the red-filter switch, the scale selector and the drum. It records the inscriptions on the two selector plates."
+              },
+              "locator": {
+                "fr": "Rubriques Description matérielle et Précision sur l’inscription.",
+                "en": "Material description and inscription details sections."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-01",
+              "status": "notice"
+            }
+          },
+          {
+            "id": "manip-notice-constructeur",
+            "name": "Jobin & Yvon · Notice du constructeur",
+            "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf",
+            "metadata": {
+              "claim": {
+                "fr": "La lampe de référence conserve une luminance fixe ; le coin photométrique variable atténue l’image de la source. La notice montre trois aspects du champ de vision.",
+                "en": "The reference lamp has fixed luminance; the movable photometric wedge attenuates the source image. The brochure shows three appearances of the field of view."
+              },
+              "locator": {
+                "fr": "Pages 2 et 3 du PDF, principe, schéma et figures 4 à 6.",
+                "en": "PDF pages 2 and 3, principle, diagram and figures 4–6."
+              },
+              "credit": "Jobin & Yvon · document diffusé par PATSTEC",
+              "verifiedOn": "2026-12-02",
+              "status": "notice"
+            }
+          },
+          {
+            "id": "manip-comparaison-662",
+            "name": "Autre exemplaire, n° 662 · IM67018007",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67018007",
+            "metadata": {
+              "claim": {
+                "fr": "Cette notice décrit des commandes analogues, mais concerne un autre exemplaire. Ses inscriptions et son état de conservation ne sont pas ceux du n° 196.",
+                "en": "This record describes analogous controls but concerns a different instrument. Its markings and condition are not those of no. 196."
+              },
+              "locator": {
+                "fr": "Rubriques Description matérielle et Précision sur l’inscription.",
+                "en": "Material description and inscription details sections."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-02",
+              "status": "notice"
+            }
+          }
+        ],
+        "mode": "approach"
+      },
+      {
         "id": "plaque",
-        "revision": 1,
+        "revision": 0,
         "title": {
           "fr": "La plaque du fabricant",
           "en": "The maker’s plate"
@@ -326,15 +940,28 @@
           },
           {
             "id": "plate-source3",
-            "name": "",
-            "url": ""
+            "name": "Autre exemplaire, n° 662 · IM67018007",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67018007",
+            "metadata": {
+              "claim": {
+                "fr": "La plaque portant la mention Arcueil appartient au pyromètre n° 662.",
+                "en": "The plate marked Arcueil belongs to pyrometer no. 662."
+              },
+              "locator": {
+                "fr": "Rubrique « Précision sur l’inscription ».",
+                "en": "Inscription details section."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-02",
+              "status": "notice"
+            }
           }
         ],
         "mode": "orbit"
       },
       {
         "id": "trepied",
-        "revision": 1,
+        "revision": 0,
         "title": {
           "fr": "Le trépied et les câbles",
           "en": "The tripod and leads"
@@ -380,14 +1007,56 @@
           {
             "id": "stand-1",
             "title": {
-              "fr": "Un appui à trois branches",
-              "en": "A three-legged support"
+              "fr": "Stabilité et alimentation de l’instrument",
+              "en": "Keeping the instrument steady and powered"
             },
             "body": {
-              "fr": "Le trépied soutient la colonne télescopique et la tête optique. Le scan montre le cordon à proximité de la colonne et des pieds.",
-              "en": "The tripod supports the telescopic column and the optical head. The scan shows the lead close to the column and feet."
+              "fr": "Le trépied et sa colonne télescopique permettent d’ajuster la hauteur et de garder une visée stable. Le cordon apporte le courant qui chauffe le filament de référence. Son éclat doit rester constant pendant qu’on le compare à la lumière du métal.",
+              "en": "The tripod and telescopic column let the operator adjust the height and keep the sight steady. The lead supplies the current that heats the reference filament. Its brightness must stay constant while the operator compares it with the light from the metal."
             },
-            "media": []
+            "media": [],
+            "sources": [
+              {
+                "id": "stand-support-source-1",
+                "name": "Inventaire du n° 196 · IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                    "en": "The record identifies no. 196 with inventory number R10422."
+                  },
+                  "locator": {
+                    "fr": "Rubrique « Précision sur l’inscription ».",
+                    "en": "Inscription details section."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "stand-support-source-2",
+                "name": "Photographie · IVR42_20076700151NUCA",
+                "url": "https://pop.culture.gouv.fr/notice/memoire/IVR42_20076700151NUCA"
+              },
+              {
+                "id": "stand-support-manual",
+                "name": "Notice Jobin & Yvon (1965) · circuit du filament",
+                "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf#page=2",
+                "metadata": {
+                  "claim": {
+                    "fr": "Un accumulateur séparé alimente la lampe de référence. Le montage comprend un pont de Wheatstone, un rhéostat et un indicateur de contrôle.",
+                    "en": "A separate accumulator powers the reference lamp. The circuit uses a Wheatstone bridge, a rheostat and a monitoring meter."
+                  },
+                  "locator": {
+                    "fr": "Page 2 du PDF, schéma optique et texte d’accompagnement.",
+                    "en": "PDF page 2, optical diagram and accompanying text."
+                  },
+                  "credit": "Jobin & Yvon · notice commerciale conservée par PATSTEC",
+                  "status": "notice"
+                }
+              }
+            ]
           },
           {
             "id": "stand-2",
@@ -396,8 +1065,8 @@
               "en": "Keeping the filament brightness steady"
             },
             "body": {
-              "fr": "Dans le montage décrit en 1965, un accumulateur extérieur fournit le courant. L’opérateur règle le rhéostat en suivant l’indicateur de zéro. L’alimentation d’origine du n° 196 reste inconnue.",
-              "en": "In the 1965 design, a separate rechargeable battery supplies the current. The operator adjusts the rheostat while watching the zero indicator. The original power supply for no. 196 is unknown."
+              "fr": "Dans le montage présenté dans la notice de 1965, un accumulateur extérieur fournit le courant. L’opérateur règle le rhéostat en suivant l’indicateur de zéro. L’alimentation d’origine du n° 196 reste inconnue.",
+              "en": "In the circuit shown in the 1965 brochure, a separate rechargeable battery supplies the current. The operator adjusts the rheostat while watching the zero indicator. The original power supply for no. 196 is unknown."
             },
             "media": [],
             "sources": [
@@ -433,14 +1102,61 @@
           {
             "id": "stand-3",
             "title": {
-              "fr": "Du scan à la visite",
-              "en": "From scan to exhibition"
+              "fr": "Les vis de réglage",
+              "en": "The levelling screws"
             },
             "body": {
-              "fr": "La table de numérisation a été détourée sur la copie web. Les couleurs proviennent du scan photographique. Les zones où les fils et les pieds touchaient la table restent à vérifier au plus près.",
-              "en": "The scanning table was cropped out of the web copy. Colour comes from the photographic scan. Areas where the leads and feet touched the table still need close review."
+              "fr": "Les vis de réglage du trépied permettent d’ajuster l’assise du pyromètre et de stabiliser sa visée.\n\nDeux d’entre elles manquaient lors de l’inventaire de 2007. Sur le modèle 3D, deux pieds présentent des logements sans molette apparente.",
+              "en": "The tripod’s levelling screws let the operator set the pyrometer level and keep it steady while taking a reading.\n\nTwo of these screws were missing when the instrument was recorded in 2007. In the 3D model, two feet show recesses with no visible adjustment knob."
             },
-            "media": []
+            "media": [],
+            "sources": [
+              {
+                "id": "stand-condition-inventory",
+                "name": "Delphine Issenmann · Inventaire IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "L’enquête de 2007 signale deux vis de réglage des pieds manquantes.",
+                    "en": "The 2007 survey reports two missing foot adjustment screws."
+                  },
+                  "locator": {
+                    "fr": "Rubriques « Précision sur l’état de conservation » et « Date de l’enquête ».",
+                    "en": "Condition details and survey date sections."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "stand-condition-photograph",
+                "name": "F. Harster · Photographie patrimoniale, 2007",
+                "url": "https://pop.culture.gouv.fr/notice/memoire/IVR42_20076700151NUCA",
+                "metadata": {
+                  "claim": {
+                    "fr": "Cette photographie du n° 196 a été prise en 2007.",
+                    "en": "This photograph of no. 196 was taken in 2007."
+                  },
+                  "locator": {
+                    "fr": "Notice Mémoire, rubriques « Objet », « Auteur » et « Datation ».",
+                    "en": "Mémoire record, object, photographer and date sections."
+                  },
+                  "rights": {
+                    "fr": "La réutilisation de la photographie nécessite l’autorisation du titulaire des droits.",
+                    "en": "Reuse of the photograph requires permission from the rights holder."
+                  },
+                  "credit": "F. Harster · Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-02",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "stand-scan-source3",
+                "name": "",
+                "url": ""
+              }
+            ]
           }
         ],
         "sources": [
@@ -474,6 +1190,301 @@
           }
         ],
         "mode": "panel"
+      },
+      {
+        "id": "laboratoire-strasbourg",
+        "revision": 0,
+        "title": {
+          "fr": "Gustave Ribaud à Strasbourg",
+          "en": "Gustave Ribaud in Strasbourg"
+        },
+        "observation": {
+          "position": [
+            1.55,
+            0.84,
+            3.55
+          ],
+          "target": [
+            -0.18,
+            0.37,
+            0.11
+          ],
+          "fov": 36
+        },
+        "view": {
+          "position": [
+            0.6,
+            1.08,
+            2.52
+          ],
+          "target": [
+            -0.2,
+            0.4,
+            0.1
+          ],
+          "fov": 36
+        },
+        "anchor": [
+          -0.2063,
+          0.3616,
+          0.1659
+        ],
+        "size": 48,
+        "visible": true,
+        "duration": 1.65,
+        "points": [
+          [
+            1.14,
+            1.03,
+            3.05
+          ]
+        ],
+        "side": "right",
+        "panelWidth": 375,
+        "pages": [
+          {
+            "id": "lab-1",
+            "title": {
+              "fr": "Du four à la mesure",
+              "en": "From the furnace to the pyrometer"
+            },
+            "body": {
+              "fr": "À Strasbourg, Gustave Ribaud chauffe des métaux par induction. Comment mesurer avec précision les températures atteintes dans ses fours ? Avec ses élèves, il développe un laboratoire de pyrométrie optique à l’Institut de physique.",
+              "en": "In Strasbourg, Gustave Ribaud used induction to heat metals. How could he measure the temperatures his furnaces reached? He and his students set up an optical pyrometry laboratory at the Institute of Physics."
+            },
+            "media": []
+          },
+          {
+            "id": "lab-2",
+            "title": {
+              "fr": "L’étalonnage du pyromètre",
+              "en": "Calibrating the pyrometer"
+            },
+            "body": {
+              "fr": "Le laboratoire établit des températures de référence à partir des points de fusion de l’or, du palladium et du platine. Des lampes étalons servent ensuite à contrôler les graduations. Ribaud publie son Traité de pyrométrie optique en 1931.",
+              "en": "The laboratory used the melting points of gold, palladium and platinum as temperature references. Standard lamps were then used to check the scale. Ribaud published his treatise on optical pyrometry in 1931."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "lab-calibration",
+                "name": "Alfred Kastler · Étalonnage et traité de 1931",
+                "url": "https://www.academie-sciences.fr/pdf/eloges/ribaud_notice.pdf#page=14",
+                "metadata": {
+                  "claim": {
+                    "fr": "Kastler décrit les références thermiques du laboratoire, le contrôle par lampes étalons et la parution du traité en 1931.",
+                    "en": "Kastler describes the laboratory’s temperature references, checks with standard lamps and publication of the treatise in 1931."
+                  },
+                  "locator": {
+                    "fr": "Pages 13 et 14 du PDF, p. 239 et 240 du texte imprimé.",
+                    "en": "PDF pages 13 and 14, printed pages 239 and 240."
+                  },
+                  "credit": "Alfred Kastler · Académie des sciences",
+                  "verifiedOn": "2026-12-02",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "lab-cal-brochure",
+                "name": "Jobin & Yvon · Notice du constructeur",
+                "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf",
+                "metadata": {
+                  "claim": {
+                    "fr": "La notice décrit un contrôle du pyromètre avec une lampe étalon à ruban de tungstène.",
+                    "en": "The brochure describes checking the pyrometer with a tungsten ribbon standard lamp."
+                  },
+                  "locator": {
+                    "fr": "Page 3 du PDF, section « Objectif de micropyrométrie ».",
+                    "en": "PDF page 3, “Micropyrometric Objective” section."
+                  },
+                  "credit": "Jobin & Yvon · document diffusé par PATSTEC",
+                  "verifiedOn": "2026-12-02",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "lab-cal-inventory",
+                "name": "Inventaire du n° 196 · IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                    "en": "The record identifies no. 196 with inventory number R10422."
+                  },
+                  "locator": {
+                    "fr": "Rubrique « Précision sur l’inscription ».",
+                    "en": "Inscription details section."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              }
+            ]
+          },
+          {
+            "id": "lab-3",
+            "title": {
+              "fr": "Le n° 196 à Strasbourg",
+              "en": "No. 196 in Strasbourg"
+            },
+            "body": {
+              "fr": "En 2007, l’inventaire recense ce pyromètre à l’Institut de physique de Strasbourg. Le numéro R10422 peint sur le boîtier identifie cet exemplaire dans les collections universitaires.",
+              "en": "The inventory records this pyrometer at Strasbourg’s Institute of Physics in 2007. The number R10422 painted on the housing identifies this instrument in the university collections."
+            },
+            "media": [],
+            "sources": [
+              {
+                "id": "lab-location-inventory",
+                "name": "Inventaire du n° 196 · IM67017864",
+                "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+                "metadata": {
+                  "claim": {
+                    "fr": "L’inventaire associe le numéro peint R10422 au pyromètre relevé à l’Institut de physique pendant l’enquête de 2007.",
+                    "en": "The inventory matches the painted number R10422 to the pyrometer recorded at the Institute of Physics during the 2007 survey."
+                  },
+                  "locator": {
+                    "fr": "Rubriques « Précision sur l’inscription », « Localisation » et « Date de l’enquête ».",
+                    "en": "Inscription details, location and survey date sections."
+                  },
+                  "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-01",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "lab-location-photograph",
+                "name": "Photographie du n° 196 · IVR42_20076700151NUCA",
+                "url": "https://pop.culture.gouv.fr/notice/memoire/IVR42_20076700151NUCA",
+                "metadata": {
+                  "claim": {
+                    "fr": "Cette photographie du n° 196 a été prise en 2007.",
+                    "en": "This photograph of no. 196 was taken in 2007."
+                  },
+                  "locator": {
+                    "fr": "Notice Mémoire, rubriques « Objet », « Auteur » et « Datation ».",
+                    "en": "Mémoire record, object, photographer and date sections."
+                  },
+                  "rights": {
+                    "fr": "La réutilisation de la photographie nécessite l’autorisation du titulaire des droits.",
+                    "en": "Reuse of the photograph requires permission from the rights holder."
+                  },
+                  "credit": "F. Harster · Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+                  "verifiedOn": "2026-12-02",
+                  "status": "notice"
+                }
+              },
+              {
+                "id": "lab-location-source3",
+                "name": "Université de Strasbourg · Contacts et accès",
+                "url": "https://physique-ingenierie.unistra.fr/faculte/contacts-acces/",
+                "metadata": {
+                  "claim": {
+                    "fr": "L’Université indique le 3 rue de l’Université comme adresse postale actuelle de la faculté.",
+                    "en": "The University lists 3 rue de l’Université as the faculty’s current postal address."
+                  },
+                  "locator": {
+                    "fr": "Rubrique « Adresse postale de la Faculté ».",
+                    "en": "Faculty postal address section."
+                  },
+                  "credit": "Université de Strasbourg",
+                  "verifiedOn": "2026-12-02",
+                  "status": "notice"
+                }
+              }
+            ],
+            "geography": {
+              "id": "lab-strasbourg-map",
+              "center": [
+                48.58,
+                7.75
+              ],
+              "marker": [
+                48.58,
+                7.75
+              ],
+              "zoom": 5,
+              "name": {
+                "fr": "Strasbourg",
+                "en": "Strasbourg"
+              },
+              "caption": {
+                "fr": "Repère à l’échelle de la ville. L’adresse indiquée est celle que donne aujourd’hui l’Université.",
+                "en": "City-level marker. The address shown is the one currently listed by the University."
+              },
+              "historicalAddress": {
+                "fr": "",
+                "en": ""
+              },
+              "currentAddress": {
+                "fr": "Faculté de physique et ingénierie, 3 rue de l’Université, Strasbourg",
+                "en": "Faculty of Physics and Engineering, 3 rue de l’Université, Strasbourg"
+              },
+              "period": "",
+              "precision": "city",
+              "provider": "outline",
+              "source": "https://physique-ingenierie.unistra.fr/faculte/contacts-acces/"
+            },
+            "mediaKind": "map"
+          }
+        ],
+        "sources": [
+          {
+            "id": "lab-kastler",
+            "name": "Alfred Kastler · Notice sur Gustave Ribaud (1965)",
+            "url": "https://www.academie-sciences.fr/pdf/eloges/ribaud_notice.pdf#page=13",
+            "metadata": {
+              "claim": {
+                "fr": "À Strasbourg, la mesure des températures atteintes par induction conduit Ribaud à créer un laboratoire de pyrométrie optique.",
+                "en": "In Strasbourg, the need to measure the temperatures reached by induction led Ribaud to set up an optical pyrometry laboratory."
+              },
+              "locator": {
+                "fr": "Page 13 du PDF, p. 239 du texte imprimé.",
+                "en": "PDF page 13, printed page 239."
+              },
+              "credit": "Alfred Kastler · Académie des sciences",
+              "verifiedOn": "2026-12-02",
+              "status": "notice"
+            }
+          },
+          {
+            "id": "lab-inventory",
+            "name": "Inventaire du n° 196 · IM67017864",
+            "url": "https://pop.culture.gouv.fr/notice/palissy/IM67017864",
+            "metadata": {
+              "claim": {
+                "fr": "La notice associe le n° 196 au numéro d’inventaire R10422.",
+                "en": "The record identifies no. 196 with inventory number R10422."
+              },
+              "locator": {
+                "fr": "Rubrique « Précision sur l’inscription ».",
+                "en": "Inscription details section."
+              },
+              "credit": "Région Alsace, Inventaire du patrimoine culturel · Université de Strasbourg",
+              "verifiedOn": "2026-12-01",
+              "status": "notice"
+            }
+          },
+          {
+            "id": "lab-brochure",
+            "name": "Jobin & Yvon · Pyromètre optique Ribaud",
+            "url": "https://www.patstec.fr/MEDIAS/009-000004242/pyrome%60tre%20optique%20Ribaud.pdf",
+            "metadata": {
+              "claim": {
+                "fr": "Le coin photométrique atténue l’image de la source chaude pendant que le filament de référence garde la même luminance.",
+                "en": "The photometric wedge dims the image of the hot source while the reference filament stays at the same brightness."
+              },
+              "locator": {
+                "fr": "Pages 2 et 3 du PDF, principe et figures 4 à 6.",
+                "en": "PDF pages 2 and 3, principle and figures 4 to 6."
+              },
+              "credit": "Jobin & Yvon · document diffusé par PATSTEC",
+              "verifiedOn": "2026-12-02",
+              "status": "notice"
+            }
+          }
+        ],
+        "mode": "approach"
       }
     ]
   },
