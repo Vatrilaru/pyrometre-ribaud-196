@@ -1396,21 +1396,21 @@
             "geography": {
               "id": "lab-strasbourg-map",
               "center": [
-                48.58,
-                7.75
+                48.5832685,
+                7.765192
               ],
               "marker": [
-                48.58,
-                7.75
+                48.583802,
+                7.763927
               ],
-              "zoom": 5,
+              "zoom": 15,
               "name": {
-                "fr": "Strasbourg",
-                "en": "Strasbourg"
+                "fr": "Institut de physique, Strasbourg",
+                "en": "Institute of Physics, Strasbourg"
               },
               "caption": {
-                "fr": "Repère à l’échelle de la ville. L’adresse indiquée est celle que donne aujourd’hui l’Université.",
-                "en": "City-level marker. The address shown is the one currently listed by the University."
+                "fr": "Une notice biographique secondaire signale un domicile au 30 rue de l’Université en 1920. Les deux repères correspondent aux adresses actuelles : environ 221 m à vol d’oiseau. Le domicile et la numérotation historique restent à confirmer par les archives.",
+                "en": "A secondary biographical source reports a residence at 30 rue de l’Université in 1920. The two markers use present-day addresses, about 221 m apart in a straight line. The residence and historical street numbering remain to be confirmed in the archives."
               },
               "historicalAddress": {
                 "fr": "",
@@ -1420,10 +1420,10 @@
                 "fr": "Faculté de physique et ingénierie, 3 rue de l’Université, Strasbourg",
                 "en": "Faculty of Physics and Engineering, 3 rue de l’Université, Strasbourg"
               },
-              "period": "",
-              "precision": "city",
+              "period": "1919-1933",
+              "precision": "exact",
               "provider": "outline",
-              "source": "https://physique-ingenierie.unistra.fr/faculte/contacts-acces/"
+              "source": "https://pop.culture.gouv.fr/notice/merimee/IA67012331"
             },
             "mediaKind": "map"
           }
